@@ -13,30 +13,29 @@ All of the algorithms to be implemented in this project route one net a time. Th
 
 ## Project Breakdown
 
-#### Mini-project #1
-Duration: Two weeks
+#### Part #1
 
-Implement a undirectional version of the Mikami-Tabuchi [1] line routing algorithm
+- Implement a undirectional version of the Mikami-Tabuchi [1] line routing algorithm
 
-#### Mini-project #2
-Duration: Two weeks
+#### Part #2
 
-Implement a unidirectional version of Hightower’s [2] line routing algorithm
+- Implement a unidirectional version of Hightower’s [2] line routing algorithm
 
-#### Mini-project #3
-Duration: Two weeks
+#### Part #3
 
-Implement a unidirectional version of Heyns’ [3] line routing algorithm
+- Implement a unidirectional version of Heyns’ [3] line routing algorithm
 
-#### Mini-project #4
-Duration: Two weeks
+#### Part #4
 
-Implement a bi-directional [4] variant of the Mikami-Tabuchi algorithm [1].
-Implement a bi-directional [4] variant of Hightower’s algorithm [2].
-Implement a bi-directional [4] variant of Heyns’ algorithm [3].
+- Implement a bi-directional [4] variant of the Mikami-Tabuchi algorithm [1].
+- Implement a bi-directional [4] variant of Hightower’s algorithm [2].
+- Implement a bi-directional [4] variant of Heyns’ algorithm [3].
 
 ## References
 [1] Koichi Mikami, Kinya Tabuchi: A computer program for optimal routing of printed circuit conductors. IFIP Congress (2) 1968: 1475-1478
+
 [2] David W. Hightower: A solution to line-routing problems on the continuous plane. DAC 1969: 1-24
+
 [3] Walter Heyns, Willy Sansen, Herman Beke: A line-expansion algorithm for the general routing problem with a guaranteed solution. DAC 1980: 243-249
+
 [4] Ira Pohl: Bi-directional Search, in Meltzer, Bernard; Michie, Donald, Machine Intelligence 6, Edingburgh University Press: 127-140 (1971)
