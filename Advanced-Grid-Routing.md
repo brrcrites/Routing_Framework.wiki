@@ -10,17 +10,14 @@ Soukup [2] described an algorithm that tries to route using depth-first search, 
 
 ## Project Breakdown
 
-#### Mini-project #1
-Duration: Two weeks
+#### Part #1
 
 Implement Rubin’s iterative congestion algorithm [1].
 
-
-#### Mini-project #2
-Duration: Two weeks
+#### Part #2
 
 Implement Soukup’s routing algorithm [2].
 
 ## References
-[1] 	F. Rubin: An iterative technique for printed wire routing. DAC 1974: 308-313
-[2]	J. Soukup: Fast maze router. DAC 1978: 100-102
+[1] F. Rubin: An iterative technique for printed wire routing. DAC 1974: 308-313
+[2] J. Soukup: Fast maze router. DAC 1978: 100-102
