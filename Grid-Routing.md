@@ -27,7 +27,7 @@ All of the algorithms to be implemented in this project route one net at a time.
 
 The submitted solution should be parameterizable, so that the user can optionally turn on the enhancements described in Steps 1 and 2, and switch between the Lee, Ruben, and Korn path-cost function. The user should also be able to specify an “overpull” parameter for Korn’s cost function as a double.
 
-_Optional:_ Implement the landmark-based cost function described by Goldberg and Harrison [5] (including the landmark selection algorithm).
+_Optional:_ Implement the landmark-based cost function described by Goldberg and Harrison [5], including the landmark selection algorithm.
 
 #### Part #3
 
