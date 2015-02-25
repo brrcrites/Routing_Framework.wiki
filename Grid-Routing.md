@@ -13,39 +13,34 @@ All of the algorithms to be implemented in this project route one net at a time.
 
 ## Project Breakdown
 
-#### Mini-project #1
-Duration: Two weeks
+#### Part #1
 
-Implement Lee’s Algorithm [1].
-Implement the 2- and 3-bit route encoding schemes for Lee’s Algorithm described by Akers [2]. 
+- Implement the base Lee’s Algorithm [1].
+- Implement the 2- and 3-bit route encoding schemes for Lee’s Algorithm described by Akers [2]. 
 
-Submit all three implementations of Lee’s Algorithm.
+#### Part #2
 
-#### Mini-project #2
-Duration: One week
-
-Implement the enhancement described by Ruben [3] to minimize the number of turns in each path.
-Implement Ruben’s strategy to always expand the cell most recently added to the wavefront in regions with no blockages among cells with equal costs [3].
-Implement Ruben’s path-cost function to direct the search [3].
-Implement Korn’s path-cost function [4].
+- Implement the enhancement described by Ruben [3] to minimize the number of turns in each path.
+- Implement Ruben’s strategy to always expand the cell most recently added to the wavefront in regions with no blockages among cells with equal costs [3].
+- Implement Ruben’s path-cost function to direct the search [3].
+- Implement Korn’s path-cost function [4].
 
 The submitted solution should be parameterizable, so that the user can optionally turn on the enhancements described in Steps 1 and 2, and switch between the Lee, Ruben, and Korn path-cost function. The user should also be able to specify an “overpull” parameter for Korn’s cost function as a double.
 
-Optional: Implement the landmark-based cost function described by Goldberg and Harrison [5] (including the landmark selection algorithm). A working implementation will guarantee each team member an additional +/- grade point at the end of the quarter (e.g., if your grade for the course is B+, I will increase it to A-). 
+_Optional:_ Implement the landmark-based cost function described by Goldberg and Harrison [5] (including the landmark selection algorithm).
 
-#### Mini-project #3
-Duration: Three weeks
+#### Part #3
 
-Implement Hadlock’s Algorithm [6] 
+- Implement Hadlock’s Algorithm [6] 
 
 The implementation should include the enhancements from Steps 1 and 2 from Mini-project #2, if at all possible.
 
-#### Mini-project #4
-Duration: Two weeks
+#### Part #4
 
 Add bi-directional search capabilities (as described by Pohl [7]) to all previously-implemented algorithms.
 
 ## References
+
 [1] C.Y. Lee: An Algorithm for Path Connections and its Applications. IRE Transactions on Electronic Computers EC-10: 346-365 (1961)
 
 [2] Sheldon B. Akers Jr.: A Modification of Lee’s Path Connection Algorithm. IEEE Transactions on Electronic Computers EC-16(1): 97-98 (1967)
@@ -57,6 +52,7 @@ Add bi-directional search capabilities (as described by Pohl [7]) to all previou
 [5] Andrew V. Goldberg, Chris Harrelson: Computing the shortest path: A search meets graph theory. SODA 2005: 156-165
 
 [6] F. O. Hadlock: A shortest path algorithm for grid graphs", Networks 7(4): 323-334 (1977)
+
 * This reference does not appear to be available online and is not available in UCR’s library. 
 
 [7] Ira Pohl: Bi-directional Search, in Meltzer, Bernard; Michie, Donald, Machine Intelligence 6, Edingburgh University Press: 127-140 (1971)
