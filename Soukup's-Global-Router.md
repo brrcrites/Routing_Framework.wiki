@@ -6,7 +6,9 @@ This project will focus on advanced planar routing algorithms that include featu
 
 Soukup [1] described two global routing algorithms (GR1 and GR2) that try to route all nets at the same time, rather than one-at-a-time. Nets may compete for cells, and even steal cells away from one another during the search process. These algorithms are very creative and competition-oriented, borrowing some concepts and ideas from game theory. 
 
-In this project, students will implement the GR1 and GR2 algorithms, as described in Ref. [1], using the code and interface provided by Brian Crites. As Ref. [1] is ambiguous in many key respects, especially in terms of how it describes when to switch from GR2 back to GR1, the students are encouraged to use their own intuition and ingenuity to make appropriate implementation decisions.
+## Project Breakdown
+
+In this project, you will implement the GR1 and GR2 algorithms, as described in Ref. [1], using the code and interface provided by Brian Crites. As Ref. [1] is ambiguous in many key respects, especially in terms of how it describes when to switch from GR2 back to GR1, the students are encouraged to use their own intuition and ingenuity to make appropriate implementation decisions.
 
 ## References
 [1] J. Soukup: Global router. DAC 1979: 481-484
